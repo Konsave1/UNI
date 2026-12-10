@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<settings>
+    <syntaxes>
+        <syntax id="cpp" name="C++" ext_list="c cc cpp cxx h hh hpp hxx">
+            <rule>
+                <pattern value="/\*" end="\*/"/>
+                <format foreground="#38713D"/>
+            </rule>
+            <rule>
+                <pattern value="//[^\n]*"/>
+                <format foreground="#38713D"/>
+            </rule>
+            <rule>
+                <pattern value="&quot;(?:[^&quot;\\]|\\.)*&quot;|'(?:[^'\\]|\\.)*'"/>
+                <format foreground="#9F382B"/>
+            </rule>
+            <rule>
+                <pattern value="^\s*#\s*[A-Za-z_]+"/>
+                <format foreground="#763C85" font_weight="75"/>
+            </rule>
+            <rule>
+                <pattern value="\b(alignas|alignof|asm|auto|bool|break|case|catch|char|char16_t|char32_t|class|const|constexpr|const_cast|continue|decltype|default|delete|do|double|dynamic_cast|else|enum|explicit|export|extern|false|float|for|friend|goto|if|inline|int|long|mutable|namespace|new|noexcept|nullptr|operator|private|protected|public|register|reinterpret_cast|return|short|signed|sizeof|static|static_assert|static_cast|struct|switch|template|this|thread_local|throw|true|try|typedef|typeid|typename|union|unsigned|using|virtual|void|volatile|wchar_t|while)\b"/>
+                <format foreground="#184C9C" font_weight="75"/>
+            </rule>
+            <rule>
+                <pattern value="\b(?:0[xX][0-9A-Fa-f]+[uUlL]*|[0-9]+(?:\.[0-9]*)?(?:[eE][+-]?[0-9]+)?[fFuUlL]*)\b"/>
+                <format foreground="#80500B"/>
+            </rule>
+        </syntax>
+    </syntaxes>
+</settings>

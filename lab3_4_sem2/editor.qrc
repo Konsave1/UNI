@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>syntaxes.xml</file>
+        <file>icons/new.png</file>
+        <file>icons/open.png</file>
+        <file>icons/save.png</file>
+        <file>icons/save-all.png</file>
+    </qresource>
+</RCC>
