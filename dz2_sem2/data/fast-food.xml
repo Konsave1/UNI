@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<dataset source="https://data.mos.ru/datasets/1903">
+  <!-- Учебная выборка. Источники и преобразование описаны в README.md. -->
+  <row id="00154654">
+    <Name>Донер Кебаб</Name>
+    <TypeObject>предприятие быстрого обслуживания</TypeObject>
+    <AdmArea>Юго-Западный административный округ</AdmArea>
+    <District>район Зюзино</District>
+    <Address>город Москва, Азовская улица, дом 4</Address>
+    <PublicPhone>
+      <item>
+        <PublicPhone>(495) 310-02-20</PublicPhone>
+      </item>
+    </PublicPhone>
+    <SeatsCount>0</SeatsCount>
+    <Latitude_WGS84>55.6604024595639050</Latitude_WGS84>
+    <Longitude_WGS84>37.6020837130616170</Longitude_WGS84>
+  </row>
+  <row id="00152556">
+    <Name>Донер хаус</Name>
+    <TypeObject>предприятие быстрого обслуживания</TypeObject>
+    <AdmArea>Южный административный округ</AdmArea>
+    <District>Нагорный район</District>
+    <Address>город Москва, Варшавское шоссе, дом 72, корпус 2</Address>
+    <PublicPhone>
+      <item>
+        <PublicPhone>(909) 978-05-50</PublicPhone>
+      </item>
+    </PublicPhone>
+    <SeatsCount>0</SeatsCount>
+    <Latitude_WGS84>55.6568386281426650</Latitude_WGS84>
+    <Longitude_WGS84>37.6187712503296300</Longitude_WGS84>
+  </row>
+  <row id="000026075">
+    <Name>МАКДОНАЛДС</Name>
+    <TypeObject>предприятие быстрого обслуживания</TypeObject>
+    <AdmArea>Центральный административный округ</AdmArea>
+    <District>Тверской район</District>
+    <Address>город Москва, Большая Бронная улица, дом 29</Address>
+    <PublicPhone>
+      <item>
+        <PublicPhone>(495) 650-16-55</PublicPhone>
+      </item>
+    </PublicPhone>
+    <SeatsCount>580</SeatsCount>
+    <Latitude_WGS84>55.7646312620702000</Latitude_WGS84>
+    <Longitude_WGS84>37.6029091881872000</Longitude_WGS84>
+  </row>
+  <row id="000026279">
+    <Name>Макдоналдс</Name>
+    <TypeObject>предприятие быстрого обслуживания</TypeObject>
+    <AdmArea>Южный административный округ</AdmArea>
+    <District>район Чертаново Южное</District>
+    <Address>город Москва, Варшавское шоссе, дом 143А</Address>
+    <PublicPhone>
+      <item>
+        <PublicPhone>(495) 727-11-40</PublicPhone>
+      </item>
+    </PublicPhone>
+    <SeatsCount>70</SeatsCount>
+    <Latitude_WGS84>55.5839403226586700</Latitude_WGS84>
+    <Longitude_WGS84>37.5992155572757700</Longitude_WGS84>
+  </row>
+  <row id="144107">
+    <Name>Суши Wok</Name>
+    <TypeObject>предприятие быстрого обслуживания</TypeObject>
+    <Address>город Москва, Азовская улица, дом 3</Address>
+    <SeatsCount>7</SeatsCount>
+  </row>
+  <row id="127674">
+    <Name>СУШИ SHOP</Name>
+    <TypeObject>предприятие быстрого обслуживания</TypeObject>
+    <Address>город Москва, улица Маршала Бирюзова, дом 13</Address>
+    <SeatsCount>12</SeatsCount>
+  </row>
+  <row id="149568">
+    <Name>Суши</Name>
+    <TypeObject>предприятие быстрого обслуживания</TypeObject>
+    <Address>город Москва, улица Маршала Василевского, дом 3, корпус 1</Address>
+    <SeatsCount>0</SeatsCount>
+  </row>
+  <row id="22301">
+    <Name>МАКДОНАЛДС</Name>
+    <TypeObject>предприятие быстрого обслуживания</TypeObject>
+    <Address>город Москва, улица Маршала Василевского, дом 17</Address>
+    <SeatsCount>45</SeatsCount>
+  </row>
+  <row id="126956">
+    <Name>Шаурма, куры-гриль</Name>
+    <TypeObject>предприятие быстрого обслуживания</TypeObject>
+    <Address>город Москва, 1-я Владимирская улица, дом 21</Address>
+    <SeatsCount>0</SeatsCount>
+  </row>
+  <row id="73331">
+    <Name>Суши фиш</Name>
+    <TypeObject>предприятие быстрого обслуживания</TypeObject>
+    <Address>город Москва, 2-я Владимирская улица, дом 36</Address>
+    <SeatsCount>3</SeatsCount>
+  </row>
+</dataset>

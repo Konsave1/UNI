@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<dataset source="https://data.mos.ru/datasets/1903">
+  <!-- Учебная выборка. Источники и преобразование описаны в README.md. -->
+  <row id="00158148">
+    <Name>Bollo Городская кофейня</Name>
+    <TypeObject>кафе</TypeObject>
+    <AdmArea>Центральный административный округ</AdmArea>
+    <District>Пресненский район</District>
+    <Address>город Москва, Васильевская улица, дом 2, корпус 1</Address>
+    <PublicPhone>
+      <item>
+        <PublicPhone>(495) 773-23-53</PublicPhone>
+      </item>
+    </PublicPhone>
+    <SeatsCount>10</SeatsCount>
+    <Latitude_WGS84>55.7698375543479730</Latitude_WGS84>
+    <Longitude_WGS84>37.5857727006965310</Longitude_WGS84>
+  </row>
+  <row id="142684">
+    <Name>Кофейня Даблби</Name>
+    <TypeObject>кафе</TypeObject>
+    <Address>город Москва, Валовая улица, дом 2-4/44, строение 1</Address>
+    <SeatsCount>20</SeatsCount>
+  </row>
+  <row id="80355">
+    <Name>Кофейня Авеню</Name>
+    <TypeObject>кафе</TypeObject>
+    <Address>город Москва, улица Бориса Галушкина, дом 10</Address>
+    <SeatsCount>38</SeatsCount>
+  </row>
+  <row id="139187">
+    <Name>Блэк-кофе мини-кофейня</Name>
+    <TypeObject>кафе</TypeObject>
+    <Address>город Москва, Зубовский бульвар, дом 16-20, строение 1</Address>
+    <SeatsCount>10</SeatsCount>
+  </row>
+  <row id="149220">
+    <Name>Кофейня «Кофе Хаус»</Name>
+    <TypeObject>кафе</TypeObject>
+    <Address>город Москва, Павелецкая площадь, дом 1А, строение 1</Address>
+    <SeatsCount>0</SeatsCount>
+  </row>
+  <row id="134332">
+    <Name>Кофейня «Шоколадница»</Name>
+    <TypeObject>кафе</TypeObject>
+    <Address>город Москва, Ленинский проспект, дом 37А</Address>
+    <SeatsCount>43</SeatsCount>
+  </row>
+  <row id="125293">
+    <Name>Кофейня «Даблби»</Name>
+    <TypeObject>кафе</TypeObject>
+    <Address>город Москва, Милютинский переулок, дом 3</Address>
+    <SeatsCount>20</SeatsCount>
+  </row>
+  <row id="158152">
+    <Name>Кофейня Делюсь Душой</Name>
+    <TypeObject>кафе</TypeObject>
+    <Address>город Москва, Пятницкая улица, дом 54, строение 1</Address>
+    <SeatsCount>12</SeatsCount>
+  </row>
+  <row id="25180">
+    <Name>КОФЕЙНЯ «ДЕ МАРКО»</Name>
+    <TypeObject>кафе</TypeObject>
+    <Address>город Москва, Смоленская-Сенная площадь, дом 23/25</Address>
+    <SeatsCount>40</SeatsCount>
+  </row>
+  <row id="125335">
+    <Name>Кофейня кофе Бин</Name>
+    <TypeObject>кафе</TypeObject>
+    <Address>город Москва, улица Хачатуряна, дом 16</Address>
+    <SeatsCount>45</SeatsCount>
+  </row>
+</dataset>

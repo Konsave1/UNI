@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<dataset source="https://data.mos.ru/datasets/1903">
+  <!-- Учебная выборка. Источники и преобразование описаны в README.md. -->
+  <row id="00151635">
+    <Name>СМЕТАНА</Name>
+    <TypeObject>кафе</TypeObject>
+    <AdmArea>Северо-Восточный административный округ</AdmArea>
+    <District>Ярославский район</District>
+    <Address>город Москва, улица Егора Абакумова, дом 9</Address>
+    <PublicPhone>
+      <item>
+        <PublicPhone>(499) 183-14-10</PublicPhone>
+      </item>
+    </PublicPhone>
+    <SeatsCount>48</SeatsCount>
+    <Latitude_WGS84>55.8790015313033730</Latitude_WGS84>
+    <Longitude_WGS84>37.7145650004360390</Longitude_WGS84>
+  </row>
+  <row id="000024309">
+    <Name>Кафе «Академия»</Name>
+    <TypeObject>кафе</TypeObject>
+    <AdmArea>Центральный административный округ</AdmArea>
+    <District>Таганский район</District>
+    <Address>город Москва, Абельмановская улица, дом 6</Address>
+    <PublicPhone>
+      <item>
+        <PublicPhone>(495) 662-30-10</PublicPhone>
+      </item>
+    </PublicPhone>
+    <SeatsCount>95</SeatsCount>
+    <Latitude_WGS84>55.7355114718314000</Latitude_WGS84>
+    <Longitude_WGS84>37.6696475969381000</Longitude_WGS84>
+  </row>
+  <row id="00148815">
+    <Name>Брусника</Name>
+    <TypeObject>кафе</TypeObject>
+    <AdmArea>Центральный административный округ</AdmArea>
+    <District>район Арбат</District>
+    <Address>город Москва, переулок Сивцев Вражек, дом 6/2</Address>
+    <PublicPhone>
+      <item>
+        <PublicPhone>(495) 697-04-89</PublicPhone>
+      </item>
+    </PublicPhone>
+    <SeatsCount>10</SeatsCount>
+    <Latitude_WGS84>55.7473904905259940</Latitude_WGS84>
+    <Longitude_WGS84>37.5981275484399900</Longitude_WGS84>
+  </row>
+  <row id="77874">
+    <Name>Родник</Name>
+    <TypeObject>кафе</TypeObject>
+    <Address>город Москва, улица Талалихина, дом 2/1, корпус 1</Address>
+    <SeatsCount>35</SeatsCount>
+  </row>
+  <row id="21894">
+    <Name>ПИЦЦЕТОРИЯ</Name>
+    <TypeObject>кафе</TypeObject>
+    <Address>город Москва, Абрамцевская улица, дом 1</Address>
+    <SeatsCount>40</SeatsCount>
+  </row>
+  <row id="119365">
+    <Name>Кафе «Вишневая метель»</Name>
+    <TypeObject>кафе</TypeObject>
+    <Address>город Москва, Абрамцевская улица, дом 9, корпус 1</Address>
+    <SeatsCount>50</SeatsCount>
+  </row>
+  <row id="23394">
+    <Name>Гогиели</Name>
+    <TypeObject>кафе</TypeObject>
+    <Address>город Москва, Авиамоторная улица, дом 49/1</Address>
+    <SeatsCount>24</SeatsCount>
+  </row>
+  <row id="22579">
+    <Name>Алло Пицца</Name>
+    <TypeObject>кафе</TypeObject>
+    <Address>город Москва, улица Авиаторов, дом 14</Address>
+    <SeatsCount>32</SeatsCount>
+  </row>
+  <row id="153644">
+    <Name>Американская Лаборатория Десертов</Name>
+    <TypeObject>кафе</TypeObject>
+    <Address>город Москва, Филипповский переулок, дом 15/5</Address>
+    <SeatsCount>20</SeatsCount>
+  </row>
+  <row id="21950">
+    <Name>Кафе</Name>
+    <TypeObject>кафе</TypeObject>
+    <Address>город Москва, Алтайская улица, дом 33/7</Address>
+    <SeatsCount>30</SeatsCount>
+  </row>
+</dataset>

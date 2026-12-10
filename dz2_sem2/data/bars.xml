@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<dataset source="https://data.mos.ru/datasets/1903">
+  <!-- Учебная выборка. Источники и преобразование описаны в README.md. -->
+  <row id="000020344">
+    <Name>Кафе Бар Бульвар</Name>
+    <TypeObject>бар</TypeObject>
+    <AdmArea>Северный административный округ</AdmArea>
+    <District>Бескудниковский район</District>
+    <Address>город Москва, Бескудниковский бульвар, дом 40, корпус 3</Address>
+    <PublicPhone>
+      <item>
+        <PublicPhone>(499) 489-72-26</PublicPhone>
+      </item>
+    </PublicPhone>
+    <SeatsCount>60</SeatsCount>
+    <Latitude_WGS84>55.8738792716378000</Latitude_WGS84>
+    <Longitude_WGS84>37.5514068513028000</Longitude_WGS84>
+  </row>
+  <row id="139766">
+    <Name>Паб «ШемроК»</Name>
+    <TypeObject>бар</TypeObject>
+    <Address>город Москва, Балаклавский проспект, дом 54</Address>
+    <SeatsCount>30</SeatsCount>
+  </row>
+  <row id="19761">
+    <Name>Бар «Фитнес-бар»</Name>
+    <TypeObject>бар</TypeObject>
+    <Address>город Москва, проспект Вернадского, дом 103, корпус 1</Address>
+    <SeatsCount>24</SeatsCount>
+  </row>
+  <row id="20632">
+    <Name>БАР В ФИТНЕС КЛУБЕ</Name>
+    <TypeObject>бар</TypeObject>
+    <Address>город Москва, Глазовский переулок, дом 5</Address>
+    <SeatsCount>4</SeatsCount>
+  </row>
+  <row id="156659">
+    <Name>Loft 17</Name>
+    <TypeObject>бар</TypeObject>
+    <Address>город Москва, Волгоградский проспект, дом 17</Address>
+    <SeatsCount>55</SeatsCount>
+  </row>
+  <row id="71163">
+    <Name>Английский паб Букингем</Name>
+    <TypeObject>бар</TypeObject>
+    <Address>город Москва, Волоколамское шоссе, дом 15/22</Address>
+    <SeatsCount>45</SeatsCount>
+  </row>
+  <row id="89471">
+    <Name>Клуб «Высотка»</Name>
+    <TypeObject>бар</TypeObject>
+    <Address>город Москва, Кудринская площадь, дом 1</Address>
+    <SeatsCount>80</SeatsCount>
+  </row>
+  <row id="120427">
+    <Name>Craft RePUBlic</Name>
+    <TypeObject>бар</TypeObject>
+    <Address>город Москва, Малый Гнездниковский переулок, дом 9, строение 7</Address>
+    <SeatsCount>38</SeatsCount>
+  </row>
+  <row id="133843">
+    <Name>Голову с плеч</Name>
+    <TypeObject>бар</TypeObject>
+    <Address>город Москва, Тверская улица, дом 12, строение 1</Address>
+    <SeatsCount>20</SeatsCount>
+  </row>
+  <row id="142195">
+    <Name>Howards Loves Craft</Name>
+    <TypeObject>бар</TypeObject>
+    <Address>город Москва, Тверская улица, дом 15</Address>
+    <SeatsCount>35</SeatsCount>
+  </row>
+</dataset>
