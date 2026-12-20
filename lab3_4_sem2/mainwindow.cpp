@@ -1,5 +1,7 @@
 #include "mainwindow.h"
 
+#include "documentedit.h"
+
 #include <QAction>
 #include <QCloseEvent>
 #include <QDialog>
@@ -10,14 +12,12 @@
 #include <QFileDialog>
 #include <QFileInfo>
 #include <QFileSystemModel>
-#include <QFontDatabase>
 #include <QHeaderView>
 #include <QKeySequence>
 #include <QLabel>
 #include <QListView>
 #include <QMenuBar>
 #include <QMessageBox>
-#include <QPlainTextEdit>
 #include <QPushButton>
 #include <QSaveFile>
 #include <QStatusBar>
@@ -27,20 +27,6 @@
 #include <QToolBar>
 #include <QTreeView>
 #include <QVBoxLayout>
-
-class DocumentEdit : public QPlainTextEdit
-{
-public:
-    explicit DocumentEdit(const QString &name)
-        : name(name), highlighter(nullptr)
-    {
-        setFont(QFontDatabase::systemFont(QFontDatabase::FixedFont));
-    }
-
-    QString name;
-    QString filePath;
-    Highlighter *highlighter;
-};
 
 namespace {
 
